@@ -1,9 +1,15 @@
 <!-- Header -->
+<!--
 <h1 align="center" class="header-title">
   Hello, World!
   <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="35px">
   <img src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/cat-notebook.gif" width="45"/>
 </h1>
+-->
+<img
+    src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/header-title.svg"
+    width="100%"
+  />
 
 <!-- About Me -->
 <h3><code>&gt; about_me.ts</code></h3>
