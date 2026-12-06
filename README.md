@@ -73,11 +73,17 @@ const fabio = {
 <div align="center">
 
 <a href="https://github.com/Fabio-Moraes/exagestor-nextjs-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fabio-Moraes&repo=exagestor-nextjs-app&theme=transparent&hide_border=true&show_owner=true" alt="exagestor-nextjs-app" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/pin/?username=Fabio-Moraes&repo=exagestor-nextjs-app&theme=transparent&hide_border=true&show_owner=true"
+    alt="exagestor-nextjs-app"
+  />
 </a>
 
 <a href="https://github.com/Fabio-Moraes/exagestor-serverless-backend">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Fabio-Moraes&repo=exagestor-serverless-backend&theme=transparent&hide_border=true&show_owner=true" alt="exagestor-serverless-backend" />
+  <img
+    src="https://github-readme-stats.vercel.app/api/pin/?username=Fabio-Moraes&repo=exagestor-serverless-backend&theme=transparent&hide_border=true&show_owner=true"
+    alt="exagestor-serverless-backend"
+  />
 </a>
 
 <a href="https://github.com/Fabio-Moraes/exagestor-websocket-backend">
