@@ -101,4 +101,4 @@ const fabio = {
 </div>
 
 <!-- Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=105&section=footer&color=0:09090b,45:172554,100:0891b2" alt="" />
+<img width="100%" src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/footer.svg" alt="" />
