@@ -97,19 +97,6 @@ const fabio = {
 
 
 <!-- GitHub Stats -->
-<h3><code>&gt; github_stats</code></h3>
-
-<div align="center">
-
-<a href="https://github.com/Fabio-Moraes">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Fabio-Moraes&show_icons=true&hide_border=true&rank_icon=github&theme=transparent&include_all_commits=true" alt="Estatísticas do GitHub de Fabio Moraes" />
-</a>
-
-<a href="https://github.com/Fabio-Moraes">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fabio-Moraes&layout=compact&hide_border=true&theme=transparent" alt="Linguagens mais utilizadas" />
-</a>
-
-<br />
 
 </div>
 
