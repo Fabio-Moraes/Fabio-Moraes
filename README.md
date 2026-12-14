@@ -9,7 +9,7 @@
 
 <!-- Sobre Mim -->
 
-<h3><code>👨🏻‍💻 &gt; sobre_mim.ts</code></h3>
+<h3><code>👨🏻‍💻 &gt; sobre_mim</code></h3>
 
 Desenvolvo aplicações Full Stack, atuando no frontend, backend, banco de dados, mobile e desktop. Antes de propor uma solução, entendo o problema a fundo, priorizando não só o funcionamento, mas também a organização, a manutenibilidade e a escalabilidade do projeto.
 
