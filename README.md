@@ -72,15 +72,19 @@ const fabio = {
 <table>
   <tr>
     <td width="100%">
-      <h3>PowerNET Telecom</h3>
+      <h3>PowerNet Telecom</h3>
       <p>
-        Website desenvolvido para a Power Net, com foco na experiência do usuário, apresentação dos serviços e identidade digital da empresa.
+        Website desenvolvido para a PowerNet Telecom, com foco na experiência do usuário, apresentação dos serviços e identidade digital da empresa.
       </p>
       <p>
         <a href="https://powernettelecom.com.br/">
           <strong>Visit Website ↗</strong>
         </a>
         &nbsp;·&nbsp;
+       <code>Website</code>
+        &nbsp;
+        <code>Web Development</code>
+        &nbsp;
         <code>Source Code: Private</code>
       </p>
     </td>
