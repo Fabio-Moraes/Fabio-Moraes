@@ -1,4 +1,4 @@
-<!-- Header -->
+ <!-- Header -->
 <h1 align="center" class="header-title">
   Hello, World!
   <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="35px">
@@ -29,10 +29,9 @@ const fabio = {
     deployment: ["Vercel", "Render"],
     tools: ["Git", "VS Code", "Figma", "Obsidian"],
     operatingSystems: ["Linux"]
-    },
+  },
   currentlyStudying: {
     status: "In Progress",
-
     virtualization: ["Proxmox"],
     orchestration: ["Kubernetes"],
     infrastructureAsCode: ["Terraform"],
@@ -68,9 +67,28 @@ const fabio = {
 </div>
 
 <!-- Featured Projects -->
+<h3><code>&gt; featured_projects</code></h3>
+
+<table>
+  <tr>
+    <td width="100%">
+      <h3>PowerNET Telecom</h3>
+      <p>
+        Website desenvolvido para a Power Net, com foco na experiência do usuário, apresentação dos serviços e identidade digital da empresa.
+      </p>
+      <p>
+        <a href="https://powernettelecom.com.br/">
+          <strong>Visit Website ↗</strong>
+        </a>
+        &nbsp;·&nbsp;
+        <code>Source Code: Private</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <!-- Contribution Snake -->
-## `> contributions`
+<h3><code>&gt; contributions</code></h3>
 
 <div align="center">
   <img
@@ -80,11 +98,7 @@ const fabio = {
   />
 </div>
 
-<br>
-
-<!-- GitHub Stats -->
-
-</div>
+<br />
 
 <!-- Footer -->
 <img width="100%" src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/footer.svg" alt="" />
