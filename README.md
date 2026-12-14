@@ -75,7 +75,7 @@ const fabio = {
 <h3><code>🚀 &gt; featured_projects</code></h3>
 
 <h3>
-  <a href="https://github.com/Fabio-Moraes/CompilerSVG">
+  <a href="https://compilersvg.vercel.app/">
     CompilerSVG <sup>↗</sup>
   </a>
 </h3>
