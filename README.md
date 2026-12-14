@@ -80,7 +80,8 @@ const fabio = {
   </a>
 </h3>
 
-Compilador de HTML/CSS para SVG com suporte a animações, permitindo transformar estruturas e estilos web em representações vetoriais. Atualmente em beta.
+Compilador que converte código HTML e CSS em arquivos SVG, interpretando elementos e estilos para gerar representações vetoriais com suporte a animações. Atualmente em beta.
+
 
 <p>
   <img src="https://img.shields.io/badge/OPEN_SOURCE-18181B?style=flat-square&logo=github&logoColor=white" alt="Open Source" />
