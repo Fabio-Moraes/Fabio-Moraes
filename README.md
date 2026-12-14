@@ -1,5 +1,5 @@
 
-<!-- Header -->
+<!-- Cabeçalho -->
 
 <h1 align="center" class="header-title">
   Hello, World!
@@ -7,9 +7,9 @@
   <img src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/cat-notebook.gif" width="45"/>
 </h1>
 
-<!-- About Me -->
+<!-- Sobre Mim -->
 
-<h3><code>👨🏻‍💻 &gt; about_me.ts</code></h3>
+<h3><code>👨🏻‍💻 &gt; sobre_mim.ts</code></h3>
 
 Desenvolvo aplicações Full Stack, atuando no frontend, backend, banco de dados, mobile e desktop. Antes de propor uma solução, entendo o problema a fundo, priorizando não só o funcionamento, mas também a organização, a manutenibilidade e a escalabilidade do projeto.
 
@@ -56,9 +56,9 @@ const fabio = {
 };
 ```
 
-<!-- Tech Stack -->
+<!-- Tecnologias -->
 
-<h3><code>🛠️ &gt; tech_stack</code></h3>
+<h3><code>🛠️ &gt; tecnologias</code></h3>
 
 <div align="center">
 
@@ -70,9 +70,9 @@ const fabio = {
 
 </div>
 
-<!-- Featured Projects -->
+<!-- Projetos em Destaque -->
 
-<h3><code>🚀 &gt; featured_projects</code></h3>
+<h3><code>🚀 &gt; projetos_em_destaque</code></h3>
 
 <h3>
   <a href="https://compilersvg.vercel.app/">
@@ -89,7 +89,7 @@ Compilador de HTML/CSS para SVG com suporte a animações, permitindo transforma
 </p>
 
 <a href="https://compilersvg.vercel.app/">
-  <img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
+  <img src="https://img.shields.io/badge/LIVE_DEMO-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
 </a>
 
 <br />
@@ -100,7 +100,7 @@ Compilador de HTML/CSS para SVG com suporte a animações, permitindo transforma
   </a>
 </h3>
 
-Desenvolvimento do website da PowerNET Telecom, com criação do design e foco na apresentação dos serviços da empresa e na facilidade de navegação.
+Desenvolvimento do website da PowerNET Telecom, desde a programação e o design até a organização das páginas, com foco na apresentação dos serviços da empresa e na facilidade de navegação.
 
 <p>
   <img src="https://img.shields.io/badge/PRIVATE_SOURCE-52525B?style=flat-square&logo=lock&logoColor=white" alt="Private Source Code" />
@@ -109,12 +109,12 @@ Desenvolvimento do website da PowerNET Telecom, com criação do design e foco n
 </p>
 
 <a href="https://powernettelecom.com.br/">
-  <img src="https://img.shields.io/badge/Visit_Website-059669?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit Website" />
+  <img src="https://img.shields.io/badge/VISIT_WEBSITE-059669?style=flat-square&logo=googlechrome&logoColor=white" alt="Visit Website" />
 </a>
 
-<!-- Contribution Snake -->
+<!-- Contribuições -->
 
-<h3><code>🐍 &gt; contributions</code></h3>
+<h3><code>🐍 &gt; contribuições</code></h3>
 
 <div align="center">
   <img
@@ -126,7 +126,7 @@ Desenvolvimento do website da PowerNET Telecom, com criação do design e foco n
 
 <br />
 
-<!-- Footer -->
+<!-- Rodapé -->
 
 <img
   width="100%"
