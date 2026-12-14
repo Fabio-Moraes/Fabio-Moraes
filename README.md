@@ -11,9 +11,13 @@
 
 <h3><code>&gt; about_me.ts</code></h3>
 
-Desenvolvo aplicações Full Stack, atuando no frontend, backend, banco de dados, mobile e desktop. Antes de propor uma solução, entendo o problema a fundo, priorizando não só o funcionamento, mas também a organização, a manutenibilidade e a escalabilidade do projeto.
+Desenvolvo aplicações Full Stack, atuando no frontend, backend, banco de dados,<br />
+mobile e desktop. Antes de propor uma solução, entendo o problema a fundo,<br />
+priorizando não só o funcionamento, mas também a organização, a manutenibilidade<br />
+e a escalabilidade do projeto.
 
-Foco em arquitetura de software, integração entre serviços e aplicações em tempo real, mantendo sempre um código bem estruturado e seguro.
+Foco em arquitetura de software, integração entre serviços e aplicações em tempo<br />
+real, mantendo sempre um código bem estruturado e seguro.
 
 ```ts
 const fabio = {
@@ -74,63 +78,37 @@ const fabio = {
 
 <h3><code>&gt; featured_projects</code></h3>
 
-<table>
-  <tr>
-    <td width="100%">
-      <h3>
-        <a href="https://github.com/Fabio-Moraes/CompilerSVG" target="_blank">
-          CompilerSVG ↗
-        </a>
-      </h3>
-      <p>
-        Compilador de HTML/CSS para SVG com suporte a animações. Atualmente em beta.
-      </p>
-      <p>
-      <code>Website</code>
-        &nbsp;
-        <code>Web Development</code>
-        &nbsp;
-        <code>Open Source Code</code>
-        &nbsp;
-        <code>Beta</code>
-        &nbsp;
-      </p>
-      <p>
-        <a href="https://compilersvg.vercel.app/" target="_blank">
-          <strong>Visit Website →</strong>
-        </a>
-        &nbsp; | &nbsp;
-        <a href="https://github.com/Fabio-Moraes/CompilerSVG" target="_blank">
-          <strong>View Repository →</strong>
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="100%">
-      <h3>
-        <a href="https://powernettelecom.com.br/" target="_blank">
-          PowerNET Telecom ↗
-        </a>
-      </h3>
-      <p>
-        Desenvolvimento de website institucional para a PowerNET Telecom, com foco na apresentação dos serviços, identidade digital e experiência de navegação.
-      </p>
-      <p>
-        <code>Website</code>
-        &nbsp;
-        <code>Web Development</code>
-        &nbsp;
-        <code>Private Source Code</code>
-      </p>
-      <p>
-        <a href="https://powernettelecom.com.br/" target="_blank">
-          <strong>Visit Website →</strong>
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
+<h3>
+  <a href="https://github.com/Fabio-Moraes/CompilerSVG">
+    CompilerSVG ↗
+  </a>
+</h3>
+
+Compilador de HTML/CSS para SVG com suporte a animações,<br />
+permitindo transformar estruturas e estilos web em representações<br />
+vetoriais. Atualmente em beta.
+
+<code>OPEN SOURCE</code> &nbsp; <code>WEB DEVELOPMENT</code> &nbsp; <code>BETA</code>
+
+<a href="https://compilersvg.vercel.app/"><strong>Explore Website ↗</strong></a>
+&nbsp; · &nbsp;
+<a href="https://github.com/Fabio-Moraes/CompilerSVG"><strong>Source Code ↗</strong></a>
+
+<br />
+
+<h3>
+  <a href="https://powernettelecom.com.br/">
+    PowerNET Telecom ↗
+  </a>
+</h3>
+
+Desenvolvimento de website institucional para a PowerNET Telecom,<br />
+com foco na apresentação dos serviços, identidade digital e<br />
+experiência de navegação.
+
+<code>PRIVATE SOURCE CODE</code> &nbsp; <code>WEB DEVELOPMENT</code> &nbsp; <code>WEBSITE</code>
+
+<a href="https://powernettelecom.com.br/"><strong>Visit Website ↗</strong></a>
 
 <!-- Contribution Snake -->
 
