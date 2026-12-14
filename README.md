@@ -91,10 +91,6 @@ Compilador de HTML/CSS para SVG com suporte a animações, permitindo transforma
 <a href="https://compilersvg.vercel.app/">
   <img src="https://img.shields.io/badge/Live_Demo-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo" />
 </a>
-&nbsp;
-<a href="https://github.com/Fabio-Moraes/CompilerSVG">
-  <img src="https://img.shields.io/badge/Source_Code-18181B?style=flat-square&logo=github&logoColor=white" alt="Source Code" />
-</a>
 
 <br />
 
