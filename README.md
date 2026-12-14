@@ -100,7 +100,7 @@ Compilador de HTML/CSS para SVG com suporte a animações, permitindo transforma
   </a>
 </h3>
 
-Desenvolvimento de website institucional para a PowerNET Telecom, com foco na apresentação dos serviços, identidade digital e experiência de navegação.
+Desenvolvimento do website da PowerNET Telecom, desde a programação e o design até a organização das páginas, com foco na apresentação dos serviços da empresa e na facilidade de navegação.
 
 <p>
   <img src="https://img.shields.io/badge/PRIVATE_SOURCE-52525B?style=flat-square&logo=lock&logoColor=white" alt="Private Source Code" />
