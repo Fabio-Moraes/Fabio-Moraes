@@ -9,7 +9,7 @@
 
 <!-- About Me -->
 
-<h3><code>👨🏻‍💻 &gt; about_me.ts</code></h3>
+## <code>👨🏻‍💻 &gt; about_me.ts</code>
 
 Desenvolvo aplicações Full Stack, atuando no frontend, backend, banco de dados, mobile e desktop. Antes de propor uma solução, entendo o problema a fundo, priorizando não só o funcionamento, mas também a organização, a manutenibilidade e a escalabilidade do projeto.
 
@@ -58,7 +58,7 @@ const fabio = {
 
 <!-- Tech Stack -->
 
-<h3><code>🛠️ &gt; tech_stack</code></h3>
+## <code>🛠️ &gt; tech_stack</code>
 
 <div align="center">
 
@@ -72,7 +72,7 @@ const fabio = {
 
 <!-- Featured Projects -->
 
-<h3><code>🚀 &gt; featured_projects</code></h3>
+## <code>🚀 &gt; featured_projects</code>
 
 <h3>
   <a href="https://compilersvg.vercel.app/">
@@ -113,8 +113,7 @@ Desenvolvimento do website da PowerNET Telecom, desde a programação e o design
 </a>
 
 <!-- Contribution Snake -->
-
-<h3><code>🐍 &gt; contributions</code></h3>
+## <code>🐍 &gt; contributions</code>
 
 <div align="center">
   <img
