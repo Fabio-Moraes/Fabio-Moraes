@@ -1,4 +1,6 @@
- <!-- Header -->
+
+<!-- Header -->
+
 <h1 align="center" class="header-title">
   Hello, World!
   <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="35px">
@@ -6,6 +8,7 @@
 </h1>
 
 <!-- About Me -->
+
 <h3><code>&gt; about_me.ts</code></h3>
 
 Desenvolvo aplicações Full Stack, atuando no frontend, backend, banco de dados, mobile e desktop. Antes de propor uma solução, entendo o problema a fundo, priorizando não só o funcionamento, mas também a organização, a manutenibilidade e a escalabilidade do projeto.
@@ -54,44 +57,83 @@ const fabio = {
 ```
 
 <!-- Tech Stack -->
+
 <h3><code>&gt; tech_stack</code></h3>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/tech-stack-01.svg" />
+  <img src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/tech-stack-01.svg" />
 
-<br />
+  <br />
 
-<img src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/tech-stack-02.svg" />
+  <img src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/tech-stack-02.svg" />
 
 </div>
 
 <!-- Featured Projects -->
+
 <h3><code>&gt; featured_projects</code></h3>
 
 <table>
   <tr>
     <td width="100%">
-      <h3>PowerNet Telecom</h3>
+      <h3>
+        <a href="https://github.com/Fabio-Moraes/CompilerSVG" target="_blank">
+          CompilerSVG ↗
+        </a>
+      </h3>
       <p>
-        Website desenvolvido para a PowerNet Telecom, com foco na experiência do usuário, apresentação dos serviços e identidade digital da empresa.
+        Compilador de HTML/CSS para SVG com suporte a animações. Atualmente em beta.
       </p>
       <p>
-        <a href="https://powernettelecom.com.br/">
-          <strong>Visit Website ↗</strong>
-        </a>
-        &nbsp;·&nbsp;
-       <code>Website</code>
+      <code>Website</code>
         &nbsp;
         <code>Web Development</code>
         &nbsp;
-        <code>Source Code: Private</code>
+        <code>Open Source Code</code>
+        &nbsp;
+        <code>Beta</code>
+        &nbsp;
+      </p>
+      <p>
+        <a href="https://compilersvg.vercel.app/" target="_blank">
+          <strong>Visit Website →</strong>
+        </a>
+        &nbsp; | &nbsp;
+        <a href="https://github.com/Fabio-Moraes/CompilerSVG" target="_blank">
+          <strong>View Repository →</strong>
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <h3>
+        <a href="https://powernettelecom.com.br/" target="_blank">
+          PowerNET Telecom ↗
+        </a>
+      </h3>
+      <p>
+        Desenvolvimento de website institucional para a PowerNET Telecom, com foco na apresentação dos serviços, identidade digital e experiência de navegação.
+      </p>
+      <p>
+        <code>Website</code>
+        &nbsp;
+        <code>Web Development</code>
+        &nbsp;
+        <code>Private Source Code</code>
+      </p>
+      <p>
+        <a href="https://powernettelecom.com.br/" target="_blank">
+          <strong>Visit Website →</strong>
+        </a>
       </p>
     </td>
   </tr>
 </table>
 
 <!-- Contribution Snake -->
+
 <h3><code>&gt; contributions</code></h3>
 
 <div align="center">
@@ -105,4 +147,9 @@ const fabio = {
 <br />
 
 <!-- Footer -->
-<img width="100%" src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/footer.svg" alt="" />
+
+<img
+  width="100%"
+  src="https://raw.githubusercontent.com/Fabio-Moraes/Fabio-Moraes/refs/heads/main/assets/footer.svg"
+  alt=""
+/>
